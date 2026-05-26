@@ -1,5 +1,30 @@
 ﻿var meusProjetos = [
 	{
+		'name': 'Lumimedia (2026)',
+		'image': 'assets/images/screencapture-lumimedia-br-2026-05-26-10_39_10.png',
+		'description': 'Painel de gestão para empresa de marketing em toldos e telas. O sistema conta com gerenciamento de contratos, telas, relatórios de visualizações, além de lembretes de pagamentos e vencimentos.'
+	},
+	{
+		'name': 'RDL Planilha para Sistema (2026)',
+		'image': 'assets/images/screencapture-rdl-orlocreative-br-controle-balcao-2026-05-26-10_32_13.png',
+		'description': 'O sistema existia em excel e foi migrado para uma aplicação web com painel administrativo para gerenciamento de balcões, matrizes globais, resultado final para precificação de blends, e venda de café.'
+	},
+	{
+		'name': 'New Life Licitação App (2025)',
+		'image': 'assets/images/screencapture-licitacao-orlocreative-br-controle-agenda-2026-05-26-10_25_10.png',
+		'description': 'Releitura completa do sistema de gerenciamento de licitações da empresa New Life. O sistema conta com painel administrativo para gerenciamento de licitações, propostas, arquivos, equipes e muito mais.'
+	},
+	{
+		'name': 'Psicóloga Gabriela Mesquita (2025)',
+		'image': 'assets/images/screencapture-psigabrielamesquita-br-2026-05-26-10_27_10.png',
+		'description': 'Site institucional para psicóloga, com foco em apresentar seus serviços, especialidades e como trabalha. Possui agendamento online via whatsapp.'
+	},
+	{
+		'name': 'AdSafras (2025)',
+		'image': 'assets/images/screencapture-adsafras-br-2026-05-26-10_21_18.png',
+		'description': 'Site institucional com foco em alta conversão.'
+	},
+	{
 		'name': 'Benguella & Bispo Landing Page (2024)',
 		'image': 'assets/images/screencapture-benguellaadv-br-lp-2024-2024-05-17-21_35_09.png',
 		'description': 'Landing page customizada com foco em alta conversão.'
@@ -10,7 +35,7 @@
 		'description': 'Site totalmente customizado com painel administrativo próprio para gerenciamento de textos, posts, planos, banners, com área de membros gratuitos e pagos, painel interativo com indices financeiros importantes retirados da API websocket da investing.com, sistema de recomendação de carteiras, aulas e opiniões de especialistas no mercado financeiro. O sistema conta também com otimização com Redis para carregamento dos paineis interativos dentro do site.'
 	},
 	{
-		'name': 'Clínicas Ajustar (2023~2024)',
+		'name': 'Clínicas Ajustar (2023~2026)',
 		'image': 'assets/images/clinicasajustar-sistema.png',
 		'description': 'Sistema de gerenciamento completo para uma clínica com tratamento em sessões. Conta com Integração com Conta Azul, Facebook Lead Ads, CRM próprio, visão geral de marketing, métricas essenciais para análise dos sócios e administrativo da empresa, sistema de agendamento, gerenciamento de contrato em sessões e sessões individuais e muito mais.'
 	},
