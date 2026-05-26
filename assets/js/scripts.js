@@ -42,7 +42,7 @@
 	{
 		'name': 'Clínica Ajustar (2023)',
 		'image': 'assets/images/screencapture-clinicasajustar-br-2023-07-02-14_19_48.png',
-		'description': 'Site instucional para a rede de Clínicas Ajustar.'
+		'description': 'Site institucional para a rede de Clínicas Ajustar.'
 	},
 	{
 		'name': 'Termômetro Social V1 (oportaldeideais) (2023)',
@@ -52,17 +52,17 @@
 	{
 		'name': 'OnBeef App (2023)',
 		'image': 'assets/images/screencapture-onbeefapp-br-2023-07-02-14_06_43.png',
-		'description': 'Site instucional da plataforma para açougues OnBeef App.'
+		'description': 'Site institucional da plataforma para açougues OnBeef App.'
 	},
 	{
 		'name': 'Benguella Advocacia do Agronegócio (2023)',
 		'image': 'assets/images/screencapture-benguellaadv-br-2023-07-02-14_07_36.png',
-		'description': 'Site instucional do grupo de advogados Benguella.'
+		'description': 'Site institucional do grupo de advogados Benguella.'
 	},
 	{
 		'name': 'Cartório índio Artiaga (2022)',
 		'image': 'assets/images/screencapture-cartorioindioartiaga-br-2023-07-02-14_08_01.png',
-		'description': 'Site instucional do 4° tabelionato de Notas de Goiânia.'
+		'description': 'Site institucional do 4° tabelionato de Notas de Goiânia.'
 	},
 	{
 		'name': 'Taurus Elegância (2022)',
