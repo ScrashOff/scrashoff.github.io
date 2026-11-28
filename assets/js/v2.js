@@ -16,7 +16,7 @@ const banner = ` ██████  ██████  ███████ �
  ██████  ██   ██ ███████ ██ ██   ████ ██`;
 
 const opcoesMenu = [
-	{ rota: 'projetos', nome: 'Projetos', info: `${meusProjetos.length} trabalhos` },
+	{ rota: 'projetos', nome: 'Projetos', info: 'uma seleção' },
 	{ rota: 'sobre', nome: 'Sobre mim', info: 'quem sou' },
 	{ rota: 'habilidades', nome: 'Habilidades', info: 'tecnologias' },
 	{ rota: 'contato', nome: 'Contato', info: 'WhatsApp, e-mail' }
@@ -145,6 +145,7 @@ function telaProjetos() {
 			<div>
 				<h1 tabindex="-1" class="oculto">Projetos</h1>
 				<p class="suave" id="total-projetos">total ${projetos.length}</p>
+				<p class="suave"># outros projetos estão sob NDA e não aparecem aqui</p>
 				<label class="filtro">
 					<span class="destaque">grep -i</span>
 					<input type="search" id="filtro" autocomplete="off" spellcheck="false" aria-label="Filtrar projetos por nome ou descrição"
