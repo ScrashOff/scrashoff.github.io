@@ -1,21 +1,9 @@
 ﻿const meusProjetos = [
 	{
-		'name': 'RevisaHub Contábil - Painel & Automações (2026)',
-		'slug': 'revisahub_2026',
-		'image': 'assets/images/screencapture-revisahub-painel-2026-11-28.jpg',
-		'description': 'Painel interno e central de automações para escritório de contabilidade. Integra Acessórias, Digisac, Questor e HubCount via API e webhooks, com rotinas agendadas que rodam sem intervenção humana: conferência da folha de pagamento com IA (OpenAI) e geração automática de relatório em PDF, análise das conversas de atendimento para identificar risco de churn, malha fiscal, detecção de quebra de sequência de notas fiscais, verificação de IBS/CBS, faturamento diário, importação automática de notas DegustOne → Questor Zen, avisos de vencimento de contrato de experiência por fila de e-mail, NPS/CSAT via webhook e exportações em Excel. Arquitetura híbrida: o painel roda em nuvem e um worker roda na máquina do escritório para acessar o sistema contábil local. Também conta com um gateway MCP do Questor para uso com agentes de IA.'
-	},
-	{
-		'name': 'CAZA - Sistema Clínico (2026)',
-		'slug': 'caza_sistema_clinico_2026',
-		'image': 'assets/images/screencapture-caza-sistema-clinico-2026-11-28.jpg',
-		'description': 'ERP completo para clínica de quiropraxia: agenda por doutor e relatório de assiduidade, triagem/anamnese e evolução por sessão, cadastro de pacientes, contratos e planos de sessões, vendas parceladas, contas a pagar e a receber, cortesias e indicações, campanhas de marketing, multi-filial com grupos de permissão e chat interno da equipe.'
-	},
-	{
-		'name': 'Eterna Viajante - Passaporte Regional (2026)',
-		'slug': 'eterna_viajante_2026',
-		'image': 'assets/images/screencapture-eternaviajante-2026-11-28.jpg',
-		'description': 'Site e loja virtual com home animada por rolagem, catálogo sincronizado de hora em hora com a YouDraw, personalização de arte, venda via WhatsApp com captura de leads e painel administrativo. Para o mesmo cliente também foi desenvolvido um app em React Native/Expo (App Viajantes) com API própria em PHP.'
+		'name': 'Kaíru Leather Craft (2026)',
+		'slug': 'kairu_leather_craft_2026',
+		'image': 'assets/images/screencapture-kairu-leathercraft-2026-11-28.jpg',
+		'description': 'Site editorial escuro e animado por rolagem para ateliê de couro e selaria artesanal. Bilíngue (PT/EN), com painel administrativo próprio, SEO e conteúdo 100% gerenciável.'
 	},
 	{
 		'name': 'Iara Jardini - Portfólio Artístico (2026)',
@@ -24,10 +12,22 @@
 		'description': 'Portfólio bilíngue (PT/EN) para artista do fogo, produtora e figurinista. Home de rolagem longa, blog, página de orçamento/booking e painel administrativo em português que controla todos os textos e imagens do site, com traduções por campo.'
 	},
 	{
-		'name': 'Kaíru Leather Craft (2026)',
-		'slug': 'kairu_leather_craft_2026',
-		'image': 'assets/images/screencapture-kairu-leathercraft-2026-11-28.jpg',
-		'description': 'Site editorial escuro e animado por rolagem para ateliê de couro e selaria artesanal. Bilíngue (PT/EN), com painel administrativo próprio, SEO e conteúdo 100% gerenciável.'
+		'name': 'Eterna Viajante - Passaporte Regional (2026)',
+		'slug': 'eterna_viajante_2026',
+		'image': 'assets/images/screencapture-eternaviajante-2026-11-28.jpg',
+		'description': 'Site e loja virtual com home animada por rolagem, catálogo sincronizado de hora em hora com a YouDraw, personalização de arte, venda via WhatsApp com captura de leads e painel administrativo. Para o mesmo cliente também foi desenvolvido um app em React Native/Expo (App Viajantes) com API própria em PHP.'
+	},
+	{
+		'name': 'CAZA - Sistema Clínico (2026)',
+		'slug': 'caza_sistema_clinico_2026',
+		'image': 'assets/images/screencapture-caza-sistema-clinico-2026-11-28.jpg',
+		'description': 'ERP completo para clínica de quiropraxia: agenda por doutor e relatório de assiduidade, triagem/anamnese e evolução por sessão, cadastro de pacientes, contratos e planos de sessões, vendas parceladas, contas a pagar e a receber, cortesias e indicações, campanhas de marketing, multi-filial com grupos de permissão e chat interno da equipe.'
+	},
+	{
+		'name': 'RevisaHub Contábil - Painel & Automações (2026)',
+		'slug': 'revisahub_2026',
+		'image': 'assets/images/screencapture-revisahub-painel-2026-11-28.jpg',
+		'description': 'Painel interno e central de automações para escritório de contabilidade. Integra Acessórias, Digisac, Questor e HubCount via API e webhooks, com rotinas agendadas que rodam sem intervenção humana: conferência da folha de pagamento com IA (OpenAI) e geração automática de relatório em PDF, análise das conversas de atendimento para identificar risco de churn, malha fiscal, detecção de quebra de sequência de notas fiscais, verificação de IBS/CBS, faturamento diário, importação automática de notas DegustOne → Questor Zen, avisos de vencimento de contrato de experiência por fila de e-mail, NPS/CSAT via webhook e exportações em Excel. Arquitetura híbrida: o painel roda em nuvem e um worker roda na máquina do escritório para acessar o sistema contábil local. Também conta com um gateway MCP do Questor para uso com agentes de IA.'
 	},
 	{
 		'name': 'Lumimedia (2026)',
