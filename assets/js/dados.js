@@ -8,8 +8,8 @@ const meusProjetos = [
 	{
 		'name': 'Iara Jardini - Portfólio Artístico (2026)',
 		'slug': 'iara_jardini_2026',
-		'image': 'assets/images/screencapture-iarajardini-2026-11-28.jpg',
-		'description': 'Portfólio bilíngue (PT/EN) para artista do fogo, produtora e figurinista. Home de rolagem longa, blog, página de orçamento/booking e painel administrativo em português que controla todos os textos e imagens do site, com traduções por campo.'
+		'image': 'assets/images/screencapture-iarajardini-final-2026-11-28.jpg',
+		'description': 'Portfólio bilíngue (PT/EN) para artista do fogo, produtora e figurinista. Home em formato de índice com páginas próprias para trajetória, fogo, performances, projetos, Kiva Designs, diário e booking com pedido de orçamento, além de painel administrativo em português que controla todos os textos e imagens do site, com traduções por campo.'
 	},
 	{
 		'name': 'Eterna Viajante - Passaporte Regional (2026)',
