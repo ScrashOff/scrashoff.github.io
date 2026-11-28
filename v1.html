@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+	<title>Fellipe Orsini - Full Stack Developer IDE</title>
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+	<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet">
+	
+	<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+	<div id="boot-screen" class="boot-screen">
+		<div class="boot-content">
+			<div class="boot-header">
+				<div class="boot-title">SISTEMA ORSINI v10.0.4</div>
+				<div class="boot-date">Goiânia, BR - 27 DE MAIO DE 2026</div>
+			</div>
+			<div id="boot-log" class="boot-log"></div>
+			<div class="progress-container">
+				<div id="progress-bar" class="progress-bar"></div>
+			</div>
+			<div class="boot-footer">
+				<button id="skip-boot-btn" class="skip-btn">Pular Inicialização [ESC]</button>
+			</div>
+		</div>
+	</div>
+
+	<div id="ide-container" class="ide-container hidden">
+		
+		<aside class="activity-bar">
+			<div class="action-top">
+				<button class="activity-btn active" data-panel="explorer" title="Explorador de Arquivos">
+					<i class="far fa-copy"></i>
+				</button>
+				<button class="activity-btn" data-panel="search" title="Pesquisar Projetos">
+					<i class="fas fa-search"></i>
+				</button>
+				<button class="activity-btn" data-panel="contact" title="Contato & Redes">
+					<i class="far fa-envelope"></i>
+				</button>
+			</div>
+			<div class="action-bottom">
+				<a href="https://github.com/ScrashOff" target="_blank" class="activity-btn" title="GitHub">
+					<i class="fab fa-github"></i>
+				</a>
+				<a href="https://api.whatsapp.com/send?phone=5562996123849" target="_blank" class="activity-btn" title="WhatsApp">
+					<i class="fab fa-whatsapp"></i>
+				</a>
+			</div>
+		</aside>
+
+		<aside id="sidebar" class="sidebar">
+			
+			<div id="panel-explorer" class="sidebar-panel active">
+				<div class="panel-header">
+					<span>EXPLORADOR</span>
+				</div>
+				<div class="panel-content">
+					<div class="tree-root">
+						<div class="tree-node folder expanded">
+							<span class="folder-title"><i class="fas fa-chevron-down toggle-icon"></i> <i class="far fa-folder-open"></i> fellipe-orsini</span>
+							<div class="tree-children">
+								<div class="tree-node file" data-file="sobre_mim.json">
+									<span class="file-title"><i class="fab fa-js-square" style="color: #f7df1e;"></i> sobre_mim.json</span>
+								</div>
+								<div class="tree-node file" data-file="habilidades.json">
+									<span class="file-title"><i class="fab fa-js-square" style="color: #f7df1e;"></i> habilidades.json</span>
+								</div>
+								<div class="tree-node folder expanded">
+									<span class="folder-title"><i class="fas fa-chevron-down toggle-icon"></i> <i class="far fa-folder-open"></i> projetos</span>
+									<div id="projects-tree-list" class="tree-children"></div>
+								</div>
+								<div class="tree-node file" data-file="contato.json">
+									<span class="file-title"><i class="fab fa-js-square" style="color: #f7df1e;"></i> contato.json</span>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<div id="panel-search" class="sidebar-panel">
+				<div class="panel-header">
+					<span>PESQUISAR PROJETOS</span>
+				</div>
+				<div class="panel-content search-panel">
+					<div class="search-input-wrapper">
+						<input type="text" id="search-input" placeholder="Pesquisar por nome, tech, descrição..." autocomplete="off">
+						<i class="fas fa-search search-icon"></i>
+					</div>
+					<div id="search-results" class="search-results">
+						<div class="search-empty">Digite algo para pesquisar na base de dados de projetos...</div>
+					</div>
+				</div>
+			</div>
+
+			<div id="panel-contact" class="sidebar-panel">
+				<div class="panel-header">
+					<span>CONTATO</span>
+				</div>
+				<div class="panel-content contact-panel-sidebar">
+					<p>Selecione o arquivo abaixo ou no Explorer para ver os detalhes:</p>
+					<div class="tree-node file" data-file="contato.json" style="padding-left: 0;">
+						<span class="file-title"><i class="fab fa-js-square" style="color: #f7df1e;"></i> contato.json</span>
+					</div>
+				</div>
+			</div>
+		</aside>
+
+		<main class="editor-viewport">
+			
+			<div class="tabs-bar-container">
+				<div id="tabs-bar" class="tabs-bar"></div>
+				<div class="preview-tabs-toggle">
+					<button class="toggle-btn active" id="toggle-preview-btn">Visualizar</button>
+					<button class="toggle-btn" id="toggle-code-btn">Código</button>
+				</div>
+			</div>
+
+			<div class="editor-body">
+				
+				<section class="pane code-pane" id="pane-code">
+					<div class="pane-header">CÓDIGO</div>
+					<div class="code-container">
+						<div class="line-numbers" id="line-numbers"></div>
+						<pre class="code-output"><code id="code-content"></code></pre>
+					</div>
+				</section>
+
+				<div class="pane-divider"></div>
+
+				<section class="pane preview-pane" id="pane-preview">
+					<div class="pane-header">
+						<span>VISUALIZAÇÃO EM TEMPO REAL</span>
+					</div>
+					<div class="preview-container" id="preview-content"></div>
+				</section>
+			</div>
+
+			<footer class="status-bar">
+				<div class="status-left">
+					<span class="status-item git-branch"><i class="fas fa-code-branch"></i> main</span>
+					<span class="status-item sync-status"><i class="fas fa-sync-alt"></i> Live Sync</span>
+				</div>
+				<div class="status-center">
+					<span class="status-title">Fellipe Orsini - Full Stack Developer</span>
+				</div>
+				<div class="status-right">
+					<span class="status-item select-file-type">JSON</span>
+					<span class="status-item select-encoding">UTF-8</span>
+					<span class="status-item select-indentation">Espaços: 2</span>
+					<span class="status-item select-position" id="editor-position">Ln 1, Col 1</span>
+				</div>
+			</footer>
+		</main>
+	</div>
+
+	<div id="custom-modal" class="custom-modal">
+		<span class="close-modal">&times;</span>
+		<div class="modal-wrapper">
+			<img class="modal-content-img" id="modal-img" src="" alt="Project Large View">
+		</div>
+	</div>
+
+	<script src="assets/js/dados.js?v=1"></script>
+	<script src="assets/js/scripts.js?v=8"></script>
+</body>
+</html>
